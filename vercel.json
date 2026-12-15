@@ -6,6 +6,7 @@
     { "source": "/spartan-foreign-accents", "destination": "/spartan-foreign-accents/", "permanent": false },
     { "source": "/spartan-swspcp-highlevel", "destination": "/spartan-swspcp-highlevel/", "permanent": false },
     { "source": "/spartan-outbound-build", "destination": "/spartan-outbound-build/", "permanent": false },
-    { "source": "/dni", "destination": "/dni/", "permanent": false }
+    { "source": "/dni", "destination": "/dni/", "permanent": false },
+    { "source": "/stripe-a-lot-2027", "destination": "/stripe-a-lot-2027/", "permanent": false }
   ]
 }
